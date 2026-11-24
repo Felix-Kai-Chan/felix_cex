@@ -1,0 +1,22 @@
+# 本地调试启动脚本
+*.sh
+
+# 本地模拟maker脚本
+binance_maker.py
+
+# 编译产物
+bin/
+
+# 测试目录
+test/
+
+# 敏感配置/日志/数据库
+*.env
+*.pem
+*.key
+*.log
+logs/
+*.db
+*.sqlite
+*.wal
+.DS_Store

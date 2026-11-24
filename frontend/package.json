@@ -1,0 +1,25 @@
+{
+  "name": "felix-cex-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/utils/format.test.js src/utils/botFunding.test.js src/utils/botParams.test.js src/utils/ethAmount.test.js src/utils/ethereum.test.js src/utils/withdrawView.test.js src/api/bot.test.js src/api/botFunding.test.js src/api/trade.test.js src/auth/session.test.js src/api/auth.test.js src/api/deposit.test.js"
+  },
+  "dependencies": {
+    "lightweight-charts": "^4.2.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@rollup/wasm-node": "^4.24.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@^4.24.0"
+  }
+}
