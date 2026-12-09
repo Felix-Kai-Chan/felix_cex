@@ -2,6 +2,10 @@
 
 [简体中文](README.md)
 
+[![Click to watch the demo video](https://img.youtube.com/vi/NjU22IEWWLw/maxresdefault.jpg)](https://www.youtube.com/watch?v=NjU22IEWWLw)
+
+> 💡 **Note**: If the cover image above is not clickable or the video fails to load due to network restrictions, please click **[here to watch the high-definition demo on YouTube](https://www.youtube.com/watch?v=NjU22IEWWLw)**.
+
 FELIX CEX is a self-developed centralized exchange backend project, featuring core exchange functionalities including order matching, order lifecycle management, balance freezing, ledger-based accounting, and blockchain deposit and withdrawal flows.
 
 The project is not yet ready for production deployment as a production-grade exchange. All features, architecture descriptions, and technical details are based on the current implementation. All screenshots are captured from the locally running application, with no fabricated trades, balances, or on-chain records.
