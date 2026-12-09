@@ -6,9 +6,7 @@
 
 > 💡 **提示**：如果上方封面无法点击，或下方播放器加载失败（网络限制），请直接点击 **[这里跳转至 YouTube 观看高清演示](https://www.youtube.com/watch?v=NjU22IEWWLw)**。
 
-<div align="center">
-  <iframe width="100%" height="450" src="https://www.youtube.com/embed/NjU22IEWWLw" title="FELIX CEX Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-</div>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/NjU22IEWWLw" frameborder="0" allowfullscreen></iframe>
 
 FELIX CEX 是一个个人自研的中心化交易所后端项目，重点实现交易撮合、订单生命周期管理、余额冻结与 Ledger 资金账本，以及基于区块链的充值和提款流程。
 
